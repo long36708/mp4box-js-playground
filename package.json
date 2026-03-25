@@ -1,0 +1,20 @@
+{
+  "name": "mp4box-js-playground",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mp4box": "^2.3.0",
+    "vue": "^3.5.31"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "unocss": "^66.6.7",
+    "vite": "^8.0.2"
+  }
+}
